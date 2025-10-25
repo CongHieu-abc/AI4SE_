@@ -1,0 +1,44 @@
+Prompt Log:
+	Prompt 1: Code Analysis (Analysis Prompt)
+- Objective: To analyze the Shopping Cart class and define the requirements for Unit Testing.
+
+- Input Files: CartController.java, OrderService.java, Product.File (Likely Product.java).
+
+- Prompt Content:
+
+"Analyze this Shopping Cart class and identify all functions that need unit testing. For each function, identify:
+
+Main functionality
+
+Input parameters and types
+
+Expected return values
+
+Potential edge cases
+
+Dependencies that need mocking"
+
+	Prompt 2: Test Code Generation (Code Generation Prompt)
+- Objective: To request the AI to generate comprehensive Unit Test code for the Shopping Cart class.
+
+- Input File: Test ID.docx (Document containing the designed Test Cases).
+
+- Prompt Content:
+
+"Create comprehensive JUnit 5 unit tests for the Shopping Cart class and its functions with the given test cases. Requirements:
+
+Use JUnit 5
+
+Use @ExtendWith(MockitoExtension.class) for Mockito integration
+
+Include @BeforeEach and @AfterEach for setup and teardown
+
+Use proper assertions (assertEquals, assertTrue, assertThrows, etc.)
+
+Add descriptive and meaningful test names
+
+Mock external dependencies (e.g., ProductService, Model, HttpServletRequest, HttpSession) using Mockito
+
+Make the code runnable in IntelliJ IDEA
+
+Cover all test cases (happy paths, edge cases, and error scenarios)"
